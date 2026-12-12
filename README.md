@@ -1,16 +1,35 @@
-## Hi there 👋
 
-<!--
-**imranulhaque613/imranulhaque613** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm MD Imranul Haque 👋
 
-Here are some ideas to get you started:
+### Software Developer | Data Analyst
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Software Engineering student at Daffodil International University (DIU).
+
+I enjoy building software applications and working with data to solve real-world problems.
+
+## About Me
+
+- 🎓 Software Engineering Student at DIU
+- 💻 Interested in Software Development
+- 📊 Learning Data Analytics and Data Science
+- 🐍 Working with Python, SQL and JavaScript
+- 🚀 Building practical projects to improve my skills
+
+## Technical Skills
+
+- **Programming:** Python, C, JavaScript
+- **Data Analysis:** NumPy, Pandas, Matplotlib, Seaborn
+- **Database:** MySQL
+- **Tools:** Git, GitHub, VS Code, Jupyter Notebook
+
+## Featured Projects
+
+Explore my projects on GitHub:
+
+https://github.com/mr-imran-haq
+
+## Connect With Me
+
+- 🌐 Portfolio: https://imranulhaque613.github.io/
+- 💻 GitHub: https://github.com/mr-imran-haq
+- 💼 LinkedIn: [Your LinkedIn Profile URL]
