@@ -32,4 +32,5 @@ https://github.com/mr-imran-haq
 
 - 🌐 Portfolio: https://imranulhaque613.github.io/
 - 💻 GitHub: https://github.com/mr-imran-haq
-- 💼 LinkedIn: [Your LinkedIn Profile URL]
+- 💻 GitHub: https://github.com/mr-imran-haq
+- 💼 LinkedIn: https://www.linkedin.com/in/imranul-haque-490a1b436?utm_source=share_via&utm_content=profile&utm_medium=member_ios
